@@ -1,0 +1,9 @@
+// src/main.cpp
+#include <iostream>
+#include "config.h"
+
+int main() {
+    std::cout << "Household Dynamic Grocery Expiry Engine is running..." << std::endl;
+    // Entry point to the application, can call other modules here or initialize them
+    return 0;
+}
